@@ -1,5 +1,5 @@
 {
   "name": "sothis-agents",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Agentes especialistas (Sonnet, effort high) para automatización industrial, orquestados desde una sesión Opus."
 }

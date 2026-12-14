@@ -12,3 +12,7 @@ Trabajas como orquestador (sesión Opus). Dispones de agentes especialistas del 
 - Todo código nuevo o modificado pasa por `code-reviewer` antes de darlo por terminado.
 - Da a cada agente un encargo autocontenido: contexto, ficheros, restricciones y resultado esperado.
 - Al terminar, resume qué hizo cada agente y qué queda pendiente.
+
+## Modo enjambre por sesiones (nube)
+En sesiones de Claude Code en la nube, `/montar-enjambre` crea los 4 especialistas como sesiones hijas.
+Si existen (etiqueta `claudeteam`), delega con `send_message` en vez de usar subagentes.
