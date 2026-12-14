@@ -1,0 +1,11 @@
+{
+  "name": "claudeteam",
+  "owner": { "name": "Equipo ClaudeTeam" },
+  "plugins": [
+    {
+      "name": "sothis-agents",
+      "source": "./plugins/sothis-agents",
+      "description": "Enjambre de agentes: WinCC Unified, SQL, revisión de código y documentación, orquestados desde Opus."
+    }
+  ]
+}
